@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landing Page</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+  <header class="header">
+    <div class="container nav-container">
+      <div class="logo">
+        <img src="images/logo.png" alt="MyLogo" />
+        <h2>RetAt</h2></div>
+      <nav class="nav">
+        <ul class="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Features</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+        <div class="menu-toggle">&#9776;</div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+  <div class="container hero-content">
+    <h1>Welcome to Our Product</h1>
+    <p>Discover the benefits of using our amazing solution that makes your life easier and faster.</p>
+    <button class="cta-button" id="revealCardsBtn">Get Started</button>
+
+    <!-- Hidden Cards -->
+    <div class="card-container" id="cardContainer">
+      <div class="card">
+        <h3>Fast Performance</h3>
+        <p>Experience blazing fast speeds and optimized performance.</p>
+      </div>
+      <div class="card">
+        <h3>Secure Data</h3>
+        <p>We ensure top-level security for your data and privacy.</p>
+      </div>
+      <div class="card">
+        <h3>24/7 Support</h3>
+        <p>Our team is always here to help, any time, any day.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  
+  <footer class="footer">
+  <div class="container footer-container">
+    <div class="footer-col brand">
+      <h2>RetAt</h2>
+      <p>Innovating your digital future.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact Us</h4>
+      <p>Email: support@retat.com</p>
+      <p>Phone: +91 90004 43210</p>
+      <p>Address: 123 Tech Park, New Delhi</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Follow Us</h4>
+      <div class="social-icons">
+        <a href="#" alt="facebook"><img src="images/facebook.png"/></a>
+        <a href="#" alt="twitter"><img src="images/instagram.png"/></a>
+        <a href="#" alt="linkedin"><img src="images/twitter.png"/></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 RetAt. All rights reserved.</p>
+  </div>
+</footer>
+
+
+  <script>
+  document.getElementById("revealCardsBtn").addEventListener("click", () => {
+    document.getElementById("cardContainer").classList.add("show");
+    document.getElementById("revealCardsBtn").style.display = "none";
+  });
+</script>
+
+</body>
+</html>
